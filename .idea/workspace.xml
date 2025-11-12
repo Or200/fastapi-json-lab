@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="762aa29c-a723-407c-bff1-2d70afc98163" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../../../06 - 26-10-25/06 - Solutions to exercises/Academic Library Management System" beforeDir="false" afterPath="$PROJECT_DIR$/../../../06 - 26-10-25/06 - Solutions to exercises/Academic Library Management System" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../09 - 29-10-25/09 - sulotion to exersices/connect four" beforeDir="false" afterPath="$PROJECT_DIR$/../../../09 - 29-10-25/09 - sulotion to exersices/connect four" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../14 - 05-11-25/14 - Solutions to exercises/Solid intro" beforeDir="false" afterPath="$PROJECT_DIR$/../../../14 - 05-11-25/14 - Solutions to exercises/Solid intro" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../15 - 06-11-25/test_3_RPG" beforeDir="false" afterPath="$PROJECT_DIR$/../../../15 - 06-11-25/test_3_RPG" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../16 - 09-11-25/16 - Solutions to exercises/Digital_Asset_Manager" beforeDir="false" afterPath="$PROJECT_DIR$/../../../16 - 09-11-25/16 - Solutions to exercises/Digital_Asset_Manager" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../17 - 10-11-25/17 - Solotion for exeresice/Library_Management_System" beforeDir="false" afterPath="$PROJECT_DIR$/../../../17 - 10-11-25/17 - Solotion for exeresice/Library_Management_System" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../18 - 11-11-25/curl basics.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Study program.rar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../week 4/Day 4/EXE/data.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../week 4/Day 4/EXE/exe 06 simple fastapi with json.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../week 4/Day 4/EXE/week3_fastapi.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../week 4/Day 4/Presentaion/06 - Python FastAPI Server.pptx" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 3
+}]]></component>
+  <component name="ProjectId" id="35NGIcTkd88idTOm5Nvwl0zYRcy" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "C:/Users/User/Desktop/User/Study program/19 - 12-11-25/19 - Solution to exeresice/fastapi_json_lab"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-164cda30dcd9-0af03a5fa574-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.26830.99" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="762aa29c-a723-407c-bff1-2d70afc98163" name="Changes" comment="" />
+      <created>1762943037647</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762943037647</updated>
+    </task>
+    <servers />
+  </component>
+</project>
